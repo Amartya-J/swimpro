@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SwimPro Lessons — Georgetown &amp; Cedar Park, TX</title>
+<meta name="description" content="Private swim lessons in Georgetown and Cedar Park, TX. $20/hr private, $35/hr semi-private at Bluffview Pool. Book your first lesson today.">
+<meta name="theme-color" content="#0047B3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230047B3'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' fill='%23FFD000'%3ES%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="SwimPro Lessons — Georgetown &amp; Cedar Park, TX">
+<meta property="og:description" content="Private swim lessons for every age and level. Technique-first instruction at Bluffview Pool.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SwimPro Lessons — Georgetown &amp; Cedar Park, TX">
+<meta name="twitter:description" content="Private swim lessons for every age and level. Technique-first instruction at Bluffview Pool.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ─── Base ─────────────────────────────────── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; font-size:16px; }
+body {
+  font-family: 'Nunito', sans-serif;
+  background: #F4F7FC;
+  color: #111;
+  -webkit-font-smoothing: antialiased;
+}
+a { color:inherit; text-decoration:none; }
+
+/* ─── Tokens ───────────────────────────────── */
+:root {
+  --blue:   #0047B3;
+  --gold:   #FFD000;
+  --dark:   #0D1B2A;
+  --ink:    #111111;
+  --muted:  #5A7080;
+  --light:  #F4F7FC;
+  --white:  #FFFFFF;
+  --rule:   #DCE5EF;
+  --pad:    clamp(24px, 5vw, 72px);
+}
+
+/* ─── Promo ────────────────────────────────── */
+.promo {
+  background: var(--gold);
+  color: var(--ink);
+  padding: 9px var(--pad);
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .03em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.promo a { color: var(--blue); font-weight: 800; }
+
+/* ─── Nav ──────────────────────────────────── */
+.nav-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: var(--white);
+  border-bottom: 2px solid var(--ink);
+}
+.nav-progress-bar {
+  height: 3px;
+  background: var(--blue);
+  width: 0%;
+  transition: width .1s linear;
+}
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px var(--pad);
+}
+.nav-logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: .04em;
+  color: var(--blue);
+  line-height: 1;
+}
+.nav-logo span { color: var(--ink); }
+.nav-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+.nav-links a {
+  font-size: .82rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  transition: color .15s;
+}
+.nav-links a:hover { color: var(--ink); }
+.nav-book {
+  background: var(--blue);
+  color: var(--white);
+  font-family: 'Nunito', sans-serif;
+  font-size: .82rem;
+  font-weight: 800;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  border: none;
+  cursor: pointer;
+  transition: background .15s, transform .15s;
+}
+.nav-book:hover { background: #003490; transform: translateY(-1px); }
+
+/* ─── Hero ─────────────────────────────────── */
+.hero {
+  background: var(--blue);
+  padding: clamp(60px, 10vw, 110px) var(--pad) clamp(50px, 8vw, 90px);
+  min-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Lane rope texture — subtle horizontal stripes */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    180deg,
+    transparent 0px,
+    transparent 58px,
+    rgba(255,255,255,.04) 58px,
+    rgba(255,255,255,.04) 62px
+  );
+  pointer-events: none;
+}
+
+.hero-kicker {
+  font-family: 'Nunito', sans-serif;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+.hero-hed {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(4.5rem, 13vw, 10.5rem);
+  line-height: .95;
+  letter-spacing: .01em;
+  color: var(--white);
+  margin-bottom: 36px;
+  max-width: 900px;
+}
+.hero-hed span {
+  display: block;
+  color: var(--gold);
+  padding-left: clamp(24px, 5vw, 80px);
+}
+.hero-foot {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.hero-sub {
+  font-size: .95rem;
+  color: rgba(255,255,255,.65);
+  max-width: 340px;
+  line-height: 1.7;
+  font-weight: 500;
+}
+.btn-gold {
+  position: relative;
+  overflow: hidden;
+  background: var(--gold);
+  color: var(--ink);
+  border: none;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: .1em;
+  padding: 16px 38px;
+  cursor: pointer;
+  transition: transform .15s;
+  display: inline-block;
+  white-space: nowrap;
+}
+.btn-gold:hover { transform: translateY(-2px); }
+/* Ripple */
+.btn-gold .ripple-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,.4);
+  transform: scale(0);
+  animation: ripple-expand .55s linear;
+  pointer-events: none;
+}
+@keyframes ripple-expand {
+  to { transform: scale(4); opacity: 0; }
+}
+
+/* ─── Shared section padding ───────────────── */
+.sec {
+  padding: clamp(56px, 9vw, 96px) var(--pad);
+}
+
+/* ─── Programs ─────────────────────────────── */
+.sec-programs {
+  background: var(--white);
+}
+.programs-header {
+  margin-bottom: 40px;
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.sec-label {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1rem;
+  letter-spacing: .14em;
+  color: var(--blue);
+  line-height: 1;
+}
+.sec-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  color: var(--ink);
+  letter-spacing: .03em;
+  line-height: 1;
+}
+.program-row {
+  display: grid;
+  grid-template-columns: 180px 130px 1fr auto;
+  align-items: center;
+  gap: 0 32px;
+  padding: 32px 0;
+  border-top: 1.5px solid var(--rule);
+}
+.program-row:last-of-type { border-bottom: 1.5px solid var(--rule); }
+.prog-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2rem;
+  letter-spacing: .04em;
+  color: var(--ink);
+  line-height: 1;
+}
+.prog-desc {
+  font-size: .8rem;
+  color: var(--muted);
+  font-weight: 600;
+  margin-top: 4px;
+}
+.prog-price {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.8rem;
+  color: var(--blue);
+  line-height: 1;
+}
+.prog-unit {
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+.prog-bullets {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.prog-bullets li {
+  font-size: .88rem;
+  font-weight: 600;
+  color: var(--muted);
+  padding-left: 14px;
+  position: relative;
+}
+.prog-bullets li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--blue);
+  font-size: .75rem;
+}
+.prog-book {
+  background: var(--ink);
+  color: var(--white);
+  border: none;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1rem;
+  letter-spacing: .1em;
+  padding: 12px 26px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .15s;
+}
+.prog-book:hover { background: var(--blue); }
+
+/* ─── Session Calculator ───────────────────── */
+.calculator {
+  margin-top: 44px;
+  background: var(--light);
+  border: 2px solid var(--rule);
+  padding: 32px 36px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 24px 32px;
+  align-items: center;
+}
+.calc-group-label {
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.calc-toggles {
+  display: flex;
+  gap: 6px;
+}
+.calc-btn {
+  flex: 1;
+  background: var(--white);
+  border: 2px solid var(--rule);
+  font-family: 'Nunito', sans-serif;
+  font-size: .82rem;
+  font-weight: 800;
+  padding: 8px 12px;
+  cursor: pointer;
+  color: var(--muted);
+  transition: all .15s;
+  text-align: center;
+}
+.calc-btn.active {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: var(--white);
+}
+.calc-result-label {
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.calc-result-price {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.8rem;
+  color: var(--blue);
+  line-height: 1;
+  transition: all .2s;
+}
+.calc-result-month {
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* ─── Credentials ──────────────────────────── */
+.sec-creds {
+  background: var(--dark);
+  padding-top: clamp(48px, 7vw, 80px);
+  padding-bottom: clamp(48px, 7vw, 80px);
+}
+.creds-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+.cred-item {
+  padding: 28px 28px;
+  border-left: 1px solid rgba(255,255,255,.1);
+}
+.cred-item:first-child { border-left: none; }
+.cred-tag {
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.cred-value {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.4;
+}
+
+/* ─── Curriculum ───────────────────────────── */
+.sec-curriculum {
+  background: var(--light);
+}
+.curriculum-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border: 2px solid var(--rule);
+}
+.curr-step {
+  padding: 32px 28px;
+  border-right: 2px solid var(--rule);
+}
+.curr-step:last-child { border-right: none; }
+.curr-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 4rem;
+  color: var(--rule);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+.curr-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.3rem;
+  letter-spacing: .04em;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.curr-body {
+  font-size: .875rem;
+  color: var(--muted);
+  line-height: 1.65;
+  font-weight: 500;
+}
+
+/* ─── Schedule ─────────────────────────────── */
+.sec-schedule {
+  background: var(--white);
+}
+.schedule-wrap {
+  margin-top: 40px;
+}
+.pool-lanes {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  height: 200px;
+  align-items: flex-end;
+  border-bottom: 3px solid var(--ink);
+  margin-bottom: 0;
+}
+.pool-lane {
+  display: flex;
+  align-items: flex-end;
+}
+.lane-bar {
+  width: 100%;
+  height: 0;
+  background: var(--blue);
+  transition: height .9s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+.pool-lane.closed .lane-bar {
+  background: var(--rule);
+  height: 8px !important;
+}
+.lane-bar::after {
+  content: attr(data-time);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--dark);
+  color: var(--white);
+  font-size: .68rem;
+  font-weight: 700;
+  white-space: nowrap;
+  padding: 4px 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .15s;
+  margin-bottom: 6px;
+}
+.pool-lane:hover .lane-bar::after { opacity: 1; }
+.lane-labels {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+.lane-label {
+  text-align: center;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: .06em;
+  color: var(--ink);
+}
+.lane-label.closed-label { color: var(--rule); }
+.lane-hours {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  margin-top: 4px;
+}
+.lane-hour {
+  text-align: center;
+  font-size: .7rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+.lane-hour.closed-hr { color: var(--rule); font-style: italic; }
+
+/* ─── Contact ──────────────────────────────── */
+.sec-contact {
+  background: var(--dark);
+  padding-top: clamp(48px, 7vw, 80px);
+  padding-bottom: clamp(48px, 7vw, 80px);
+}
+.contact-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+}
+.contact-cell {
+  padding: 20px 32px 20px 0;
+  border-right: 1px solid rgba(255,255,255,.1);
+}
+.contact-cell:last-child { border-right: none; padding-right: 0; padding-left: 32px; }
+.contact-cell:nth-child(2) { padding-left: 32px; }
+.contact-kicker {
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.contact-val {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--white);
+}
+.contact-val a { color: var(--white); }
+.contact-val a:hover { color: var(--gold); }
+
+/* ─── CTA ──────────────────────────────────── */
+.sec-cta {
+  background: var(--gold);
+  padding: clamp(56px, 9vw, 96px) var(--pad);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.cta-hed {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  color: var(--ink);
+  line-height: .95;
+  letter-spacing: .02em;
+  max-width: 540px;
+}
+.btn-dark {
+  background: var(--ink);
+  color: var(--white);
+  border: none;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.3rem;
+  letter-spacing: .1em;
+  padding: 18px 44px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .15s, transform .15s;
+  display: inline-block;
+}
+.btn-dark:hover { background: var(--blue); transform: translateY(-2px); }
+
+/* ─── Footer ───────────────────────────────── */
+footer {
+  background: var(--dark);
+  padding: 24px var(--pad);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+.footer-copy {
+  font-size: .78rem;
+  font-weight: 600;
+  color: rgba(255,255,255,.35);
+  letter-spacing: .04em;
+}
+.footer-copy a { color: rgba(255,255,255,.35); }
+
+/* ─── Reveal animations ────────────────────── */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .65s ease, transform .65s ease;
+}
+[data-reveal].visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─── Responsive ───────────────────────────── */
+@media (max-width: 900px) {
+  .program-row { grid-template-columns: 1fr 1fr; row-gap: 16px; }
+  .prog-bullets { display: none; }
+  .prog-book { grid-column: span 2; width: 100%; }
+  .calculator { grid-template-columns: 1fr 1fr; }
+  .calc-result-section { grid-column: span 2; }
+  .creds-grid { grid-template-columns: 1fr 1fr; }
+  .cred-item:nth-child(3) { border-left: none; }
+  .curriculum-steps { grid-template-columns: 1fr 1fr; }
+  .curr-step:nth-child(2) { border-right: none; }
+  .curr-step:nth-child(3) { border-top: 2px solid var(--rule); }
+  .curr-step:nth-child(4) { border-top: 2px solid var(--rule); border-right: none; }
+  .contact-row { grid-template-columns: 1fr 1fr; }
+  .contact-cell:first-child { border-right: 1px solid rgba(255,255,255,.1); padding-right: 24px; }
+  .contact-cell:nth-child(2) { border-right: none; padding-left: 24px; }
+  .contact-cell:last-child { grid-column: span 2; border-top: 1px solid rgba(255,255,255,.1); padding: 20px 0 0; border-left: none; }
+}
+@media (max-width: 640px) {
+  .nav-links > a { display: none; }
+  .hero-hed { font-size: clamp(3.4rem, 16vw, 5.5rem); }
+  .hero-hed span { padding-left: 16px; }
+  .creds-grid { grid-template-columns: 1fr; }
+  .cred-item { border-left: none; border-top: 1px solid rgba(255,255,255,.1); }
+  .cred-item:first-child { border-top: none; }
+  .curriculum-steps { grid-template-columns: 1fr; }
+  .curr-step { border-right: none; border-top: 2px solid var(--rule); }
+  .curr-step:first-child { border-top: none; }
+  .contact-row { grid-template-columns: 1fr; }
+  .contact-cell { border-right: none !important; border-top: 1px solid rgba(255,255,255,.1) !important; padding: 20px 0 !important; }
+  .contact-cell:first-child { border-top: none !important; }
+  .calculator { grid-template-columns: 1fr; }
+  .calc-result-section { grid-column: 1; }
+  .sec-cta { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] { opacity:1; transform:none; transition:none; }
+  .lane-bar { transition: none; }
+  .btn-gold, .btn-dark, .nav-book { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- Promo -->
+<div class="promo">
+  <span>&#127881; First 5 clients: <strong>20% off your first lesson</strong> — limited spots left</span>
+  <span>Call or text to claim &rarr; <a href="tel:5126887983">(512) 688-7983</a></span>
+</div>
+
+<!-- Nav -->
+<div class="nav-wrap">
+  <div class="nav-progress-bar" id="navProgress"></div>
+  <div class="nav-inner">
+    <div class="nav-logo">SWIM<span>PRO</span></div>
+    <nav class="nav-links">
+      <a href="#programs">Pricing</a>
+      <a href="#curriculum">Curriculum</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#contact">Contact</a>
+      <button class="nav-book book-btn">Book a lesson</button>
+    </nav>
+  </div>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero-kicker">Georgetown &amp; Cedar Park, Texas &nbsp;·&nbsp; Private Swim Instruction</div>
+  <h1 class="hero-hed">
+    Scared of
+    <span>the deep end?</span>
+    Not for long.
+  </h1>
+  <div class="hero-foot">
+    <p class="hero-sub">10+ years of competitive swimming. Patient instruction at Bluffview Pool — every stroke built right from the start.</p>
+    <button class="btn-gold book-btn">Book a lesson &rarr;</button>
+  </div>
+</section>
+
+<!-- Programs + Calculator -->
+<section class="sec sec-programs" id="programs" data-reveal>
+  <div class="programs-header">
+    <div class="sec-label">Programs</div>
+    <h2 class="sec-title">Pick your lesson type</h2>
+  </div>
+
+  <div class="program-row">
+    <div>
+      <div class="prog-name">Private</div>
+      <div class="prog-desc">1 child · full attention</div>
+    </div>
+    <div>
+      <div class="prog-price">$20</div>
+      <div class="prog-unit">per hour</div>
+    </div>
+    <ul class="prog-bullets">
+      <li>One-on-one coaching every session</li>
+      <li>Custom skill development plan</li>
+      <li>Flexible scheduling around your family</li>
+      <li>Progress logged each lesson</li>
+    </ul>
+    <button class="prog-book book-btn">Book</button>
+  </div>
+
+  <div class="program-row">
+    <div>
+      <div class="prog-name">Semi&#8209;Private</div>
+      <div class="prog-desc">2 children · learn together</div>
+    </div>
+    <div>
+      <div class="prog-price">$35</div>
+      <div class="prog-unit">per hour · $17.50 each</div>
+    </div>
+    <ul class="prog-bullets">
+      <li>Max 2 students — not a group class</li>
+      <li>Great for siblings or friends</li>
+      <li>Same structured curriculum</li>
+      <li>Most affordable option per child</li>
+    </ul>
+    <button class="prog-book book-btn">Book</button>
+  </div>
+
+  <!-- Session Calculator -->
+  <div class="calculator" data-reveal>
+    <div>
+      <div class="calc-group-label">Lesson type</div>
+      <div class="calc-toggles">
+        <button class="calc-btn active" data-type="private">Private<br>$20/hr</button>
+        <button class="calc-btn" data-type="semi">Semi-Private<br>$35/hr</button>
+      </div>
+    </div>
+    <div>
+      <div class="calc-group-label">Lessons per week</div>
+      <div class="calc-toggles">
+        <button class="calc-btn active" data-freq="1">1×</button>
+        <button class="calc-btn" data-freq="2">2×</button>
+        <button class="calc-btn" data-freq="3">3×</button>
+      </div>
+    </div>
+    <div class="calc-result-section">
+      <div class="calc-result-label">Your estimated cost</div>
+      <div class="calc-result-price" id="calcPrice">$20</div>
+      <div class="calc-result-month" id="calcMonth">per week &nbsp;·&nbsp; ≈ $86/month</div>
+    </div>
+    <div>
+      <button class="btn-gold book-btn" style="font-size:1rem; padding:14px 28px;">
+        Sign up &rarr;
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Credentials -->
+<div class="sec sec-creds" data-reveal>
+  <div class="creds-grid">
+    <div class="cred-item">
+      <div class="cred-tag">Experience</div>
+      <div class="cred-value">10+ years competitive swimming</div>
+    </div>
+    <div class="cred-item">
+      <div class="cred-tag">Scouting</div>
+      <div class="cred-value">Eagle Scout — Boy Scouts of America</div>
+    </div>
+    <div class="cred-item">
+      <div class="cred-tag">Location</div>
+      <div class="cred-value">Bluffview Pool, Georgetown TX</div>
+    </div>
+    <div class="cred-item">
+      <div class="cred-tag">Approach</div>
+      <div class="cred-value">Technique-first. Every age, every level.</div>
+    </div>
+  </div>
+</div>
+
+<!-- Curriculum -->
+<section class="sec sec-curriculum" id="curriculum" data-reveal>
+  <div class="programs-header">
+    <div class="sec-label">Method</div>
+    <h2 class="sec-title">How every swimmer progresses</h2>
+  </div>
+  <div class="curriculum-steps">
+    <div class="curr-step">
+      <div class="curr-num">1</div>
+      <div class="curr-title">Water Comfort</div>
+      <div class="curr-body">Breath control, water entry, and building genuine confidence before any stroke work begins.</div>
+    </div>
+    <div class="curr-step">
+      <div class="curr-num">2</div>
+      <div class="curr-title">Float &amp; Streamline</div>
+      <div class="curr-body">Front and back floats, neutral body position, learning to let the water support you.</div>
+    </div>
+    <div class="curr-step">
+      <div class="curr-num">3</div>
+      <div class="curr-title">Kick &amp; Stroke</div>
+      <div class="curr-body">Freestyle, backstroke, and breaststroke — built correctly from the start so there's nothing to unlearn later.</div>
+    </div>
+    <div class="curr-step">
+      <div class="curr-num">4</div>
+      <div class="curr-title">Endurance &amp; Independence</div>
+      <div class="curr-body">Stamina, efficiency, and swimming the full length of the pool without stopping or assistance.</div>
+    </div>
+  </div>
+</section>
+
+<!-- Pool Lane Schedule -->
+<section class="sec sec-schedule" id="schedule" data-reveal>
+  <div class="programs-header">
+    <div class="sec-label">Availability</div>
+    <h2 class="sec-title">Open lesson hours</h2>
+  </div>
+  <div class="schedule-wrap">
+    <div class="pool-lanes" id="poolLanes">
+      <!-- Mon-Thu: 4hr slots -->
+      <div class="pool-lane" data-hours="4">
+        <div class="lane-bar" data-time="8am – noon"></div>
+      </div>
+      <div class="pool-lane" data-hours="4">
+        <div class="lane-bar" data-time="8am – noon"></div>
+      </div>
+      <div class="pool-lane" data-hours="4">
+        <div class="lane-bar" data-time="8am – noon"></div>
+      </div>
+      <div class="pool-lane" data-hours="4">
+        <div class="lane-bar" data-time="8am – noon"></div>
+      </div>
+      <!-- Fri: closed -->
+      <div class="pool-lane closed" data-hours="0">
+        <div class="lane-bar"></div>
+      </div>
+      <!-- Sat-Sun: 7hr slots -->
+      <div class="pool-lane" data-hours="7">
+        <div class="lane-bar" data-time="8am – 3pm"></div>
+      </div>
+      <div class="pool-lane" data-hours="7">
+        <div class="lane-bar" data-time="8am – 3pm"></div>
+      </div>
+    </div>
+    <div class="lane-labels">
+      <div class="lane-label">MON</div>
+      <div class="lane-label">TUE</div>
+      <div class="lane-label">WED</div>
+      <div class="lane-label">THU</div>
+      <div class="lane-label closed-label">FRI</div>
+      <div class="lane-label">SAT</div>
+      <div class="lane-label">SUN</div>
+    </div>
+    <div class="lane-hours">
+      <div class="lane-hour">8am–noon</div>
+      <div class="lane-hour">8am–noon</div>
+      <div class="lane-hour">8am–noon</div>
+      <div class="lane-hour">8am–noon</div>
+      <div class="lane-hour closed-hr">closed</div>
+      <div class="lane-hour">8am–3pm</div>
+      <div class="lane-hour">8am–3pm</div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<div class="sec sec-contact" id="contact" data-reveal>
+  <div class="contact-row">
+    <div class="contact-cell">
+      <div class="contact-kicker">Phone / Text</div>
+      <div class="contact-val"><a href="tel:5126887983">(512) 688-7983</a></div>
+    </div>
+    <div class="contact-cell">
+      <div class="contact-kicker">Location</div>
+      <div class="contact-val">Bluffview Pool<br>Georgetown / Cedar Park, TX</div>
+    </div>
+    <div class="contact-cell">
+      <div class="contact-kicker">Ready to start?</div>
+      <div class="contact-val">
+        <button class="btn-gold book-btn" style="font-size:1rem; padding:13px 28px;">
+          Open registration form &rarr;
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="sec-cta" data-reveal>
+  <div class="cta-hed">Spots fill by word of mouth.<br>There's one left. Probably.</div>
+  <button class="btn-dark book-btn">Register now &rarr;</button>
+</div>
+
+<!-- Footer -->
+<footer>
+  <span class="footer-copy">&copy; 2026 SwimPro Lessons &nbsp;&mdash;&nbsp; Georgetown, Texas</span>
+  <span class="footer-copy"><a href="tel:5126887983">(512) 688-7983</a></span>
+</footer>
+
+<script>
+/* ── Form URL ── */
+const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSddQ3QWSdp9rBDXlDS-SiXp5L2INJguJcWge3QmgWMhDBA_NQ/viewform";
+
+/* ── Book buttons: ripple + open form ── */
+document.querySelectorAll('.book-btn').forEach(function(btn) {
+  btn.addEventListener('click', function(e) {
+    e.preventDefault();
+    // Ripple on .btn-gold elements
+    if (btn.classList.contains('btn-gold')) {
+      var r = document.createElement('span');
+      r.classList.add('ripple-circle');
+      var rect = btn.getBoundingClientRect();
+      var size = Math.max(rect.width, rect.height);
+      r.style.cssText = 'width:'+size+'px;height:'+size+'px;left:'+(e.clientX-rect.left-size/2)+'px;top:'+(e.clientY-rect.top-size/2)+'px;';
+      btn.appendChild(r);
+      setTimeout(function(){ r.remove(); }, 600);
+    }
+    window.open(FORM, '_blank', 'noopener');
+  });
+});
+
+/* ── Session Calculator ── */
+var calcType = 'private';
+var calcFreq = 1;
+var prices = { private: 20, semi: 35 };
+
+function updateCalc() {
+  var weekly = prices[calcType] * calcFreq;
+  var monthly = Math.round(weekly * 4.33);
+  document.getElementById('calcPrice').textContent = '$' + weekly;
+  document.getElementById('calcMonth').textContent = 'per week\u00a0·\u00a0\u2248\u00a0$' + monthly + '/month';
+}
+
+document.querySelectorAll('[data-type]').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    calcType = this.dataset.type;
+    document.querySelectorAll('[data-type]').forEach(function(b){ b.classList.remove('active'); });
+    this.classList.add('active');
+    updateCalc();
+  });
+});
+
+document.querySelectorAll('[data-freq]').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    calcFreq = parseInt(this.dataset.freq);
+    document.querySelectorAll('[data-freq]').forEach(function(b){ b.classList.remove('active'); });
+    this.classList.add('active');
+    updateCalc();
+  });
+});
+
+/* ── Pool Lane Schedule bars ── */
+var MAX_HOURS = 7;
+var CONTAINER_H = 200;
+
+var lanesAnimated = false;
+function animateLanes() {
+  if (lanesAnimated) return;
+  lanesAnimated = true;
+  document.querySelectorAll('.pool-lane:not(.closed)').forEach(function(lane) {
+    var hours = parseInt(lane.dataset.hours);
+    var pct = (hours / MAX_HOURS) * 100;
+    lane.querySelector('.lane-bar').style.height = pct + '%';
+  });
+}
+
+var scheduleSection = document.getElementById('schedule');
+if (scheduleSection) {
+  var laneObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        // Short delay so CSS transition fires after height is set from 0
+        setTimeout(animateLanes, 100);
+        laneObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.2 });
+  laneObserver.observe(scheduleSection);
+}
+
+/* ── Scroll reveal ── */
+var revealObserver = new IntersectionObserver(function(entries) {
+  entries.forEach(function(entry) {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.08 });
+
+document.querySelectorAll('[data-reveal]').forEach(function(el) {
+  revealObserver.observe(el);
+});
+
+/* ── Scroll progress bar in nav ── */
+window.addEventListener('scroll', function() {
+  var scrollTop = window.scrollY;
+  var docH = document.documentElement.scrollHeight - window.innerHeight;
+  var pct = docH > 0 ? (scrollTop / docH) * 100 : 0;
+  document.getElementById('navProgress').style.width = pct + '%';
+}, { passive: true });
+</script>
+</body>
+</html>
