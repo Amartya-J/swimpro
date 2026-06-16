@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SwimPro Lessons — Private Swim Instruction</title>
-<meta name="description" content="Private swim lessons for every age and level. $20/hr private, $35/hr semi-private. Available every day — flexible scheduling. Book your first lesson today.">
+<meta name="description" content="Private swim lessons for every age and level. $15/30 min private, $25/30 min semi-private. Available every day — flexible scheduling. Book your first lesson today.">
 <meta name="theme-color" content="#0047B3">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230047B3'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' fill='%23FFD000'%3ES%3C/text%3E%3C/svg%3E">
 <meta property="og:title" content="SwimPro Lessons — Private Swim Instruction">
@@ -702,8 +702,8 @@ footer {
       <div class="prog-desc">1 child · full attention</div>
     </div>
     <div>
-      <div class="prog-price">$20</div>
-      <div class="prog-unit">per hour</div>
+      <div class="prog-price">$15</div>
+      <div class="prog-unit">per 30 minutes</div>
     </div>
     <ul class="prog-bullets">
       <li>One-on-one coaching every session</li>
@@ -720,8 +720,8 @@ footer {
       <div class="prog-desc">2 children · learn together</div>
     </div>
     <div>
-      <div class="prog-price">$35</div>
-      <div class="prog-unit">per hour · $17.50 each</div>
+      <div class="prog-price">$25</div>
+      <div class="prog-unit">per 30 minutes · $12.50 each</div>
     </div>
     <ul class="prog-bullets">
       <li>Max 2 students — not a group class</li>
@@ -737,8 +737,8 @@ footer {
     <div>
       <div class="calc-group-label">Lesson type</div>
       <div class="calc-toggles">
-        <button class="calc-btn active" data-type="private">Private<br>$20/hr</button>
-        <button class="calc-btn" data-type="semi">Semi-Private<br>$35/hr</button>
+        <button class="calc-btn active" data-type="private">Private<br>$15/30 min</button>
+        <button class="calc-btn" data-type="semi">Semi-Private<br>$25/30 min</button>
       </div>
     </div>
     <div>
@@ -751,8 +751,8 @@ footer {
     </div>
     <div class="calc-result-section">
       <div class="calc-result-label">Your estimated cost</div>
-      <div class="calc-result-price" id="calcPrice">$20</div>
-      <div class="calc-result-month" id="calcMonth">per week &nbsp;·&nbsp; ≈ $86/month</div>
+      <div class="calc-result-price" id="calcPrice">$15</div>
+      <div class="calc-result-month" id="calcMonth">per week &nbsp;·&nbsp; ≈ $65/month</div>
     </div>
     <div>
       <button class="btn-gold book-btn" style="font-size:1rem; padding:14px 28px;">
@@ -925,7 +925,7 @@ document.querySelectorAll('.book-btn').forEach(function(btn) {
 /* ── Session Calculator ── */
 var calcType = 'private';
 var calcFreq = 1;
-var prices = { private: 20, semi: 35 };
+var prices = { private: 15, semi: 25 };
 
 function updateCalc() {
   var weekly = prices[calcType] * calcFreq;
